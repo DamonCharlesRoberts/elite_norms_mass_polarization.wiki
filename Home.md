@@ -6,7 +6,7 @@ This wiki is a supplement to the `readme.md` file. The `readme.md` file provides
 
 ## What is this repository?
 
-This repository is for replication purposes for an academic book project. Those who wish to replicate all parts of the project have access to all of the data, code, and files generated for this project.
+This repository is for replication purposes for an academic project. Those who wish to replicate all parts of the project have access to all of the data, code, and files generated for this project.
 
 ## What tools am I using in this repository?
 
@@ -22,5 +22,5 @@ If you are not familiar with Quarto, I'd recommend checking out their [extensive
 
 This repository is for replication purposes. If you are not a listed collaborator on the project and if you notice an issue in the project, feel free to create an Issue in the repository by going to the "Issues" tab. For those who notify us of issues, we are happy to acknowledge your feedback on our project!
 
-For those that are listed as collaborators on the project and want to know how to collaborate, please read the [Collaboration](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/wiki/3.-Collaboration) page on this [WIKI](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/wiki/).
+For those that are listed as collaborators on the project and want to know how to collaborate, please read the [Collaboration](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/wiki/Notes-for-collaborators) page on this [WIKI](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/wiki/).
 
